@@ -1,0 +1,618 @@
+{
+ "id": 17,
+ "title": "Pasted ChatGPT analysis",
+ "role": "Regional Training / Microfinance, NBFC & Banking Training Role (exact title not visible)",
+ "created": "30 Nov 2026, 07:22 PM",
+ "jd_text": "",
+ "report": {
+  "role": "Regional Training / Microfinance, NBFC & Banking Training Role (exact title not visible)",
+  "role_label": "Regional Training / Microfinance, NBFC & Banking Training Role (exact title not visible)",
+  "match_pct": 52,
+  "have": [
+   {
+    "key": "Training Needs Analysis and Training Need Identification",
+    "why": "The JD requires identification of capability gaps through field visits, audit findings and business performance. Your resume demonstrates TNA/TNI and performance-gap diagnosis.",
+    "jd_quote": "Identify training needs through field visits, audit findings, and business performance"
+   },
+   {
+    "key": "Induction and New Hire Training",
+    "why": "The role requires induction training for new joiners. You have delivered NHT across multiple organizations.",
+    "jd_quote": "Conduct induction training for new joiners"
+   },
+   {
+    "key": "Functional and Product Training",
+    "why": "You have experience delivering product, process and sales capability training.",
+    "jd_quote": "Deliver functional training on microfinance operations, credit processes, disbursement and collections"
+   },
+   {
+    "key": "Refresher Training",
+    "why": "Your resume explicitly mentions refresher programs and performance-based learning interventions.",
+    "jd_quote": "Facilitate refresher training programs based on performance gaps"
+   },
+   {
+    "key": "Field Coaching and OJT",
+    "why": "You have conducted more than 50 OJT and field-coaching interventions.",
+    "jd_quote": "Observe center meetings and provide on-the-job coaching"
+   },
+   {
+    "key": "Training Calendar Management",
+    "why": "You have managed training planning and calendar activities.",
+    "jd_quote": "Prepare monthly and quarterly training calendar"
+   },
+   {
+    "key": "Training MIS and Reporting",
+    "why": "Your resume demonstrates dashboards, MIS, reporting and learner-performance tracking.",
+    "jd_quote": "Maintain training records and assessment scores; Track effectiveness and submit reports"
+   },
+   {
+    "key": "Training Effectiveness Evaluation",
+    "why": "You track learner performance, training outcomes and coaching effectiveness.",
+    "jd_quote": "Training effectiveness scores"
+   },
+   {
+    "key": "Business Alignment",
+    "why": "You partner with Sales, Operations, HR and business leaders to align learning with productivity goals.",
+    "jd_quote": "Align training plans with business requirements"
+   },
+   {
+    "key": "Performance Gap-Based Interventions",
+    "why": "You use performance data and field observations to design targeted training interventions.",
+    "jd_quote": "Facilitate refresher training programs based on performance gaps"
+   },
+   {
+    "key": "Training Team Leadership",
+    "why": "You currently lead and mentor eight training professionals. The JD expects regional capability development, although a specific team size is not mentioned.",
+    "jd_quote": "To strengthen employee capability across the region by delivering structured training programs"
+   },
+   {
+    "key": "Training Content Development and Instructional Design",
+    "why": "Your experience designing facilitator guides, assessments, learning materials and digital practice platforms supports structured training delivery.",
+    "jd_quote": "delivering structured training programs"
+   },
+   {
+    "key": "Stakeholder Communication",
+    "why": "You coordinate with Operations, HRBP and business leaders. This is relevant to communication across branches.",
+    "jd_quote": "Ensure effective communication across branches"
+   },
+   {
+    "key": "Digital Learning and Knowledge Management",
+    "why": "You developed digital learning applications and a sales knowledge hub. These are additional capabilities, not separate mandatory JD requirements.",
+    "jd_quote": ""
+   },
+   {
+    "key": "Excel, Google Sheets and Data Reporting",
+    "why": "Your reporting, dashboard and data-analysis experience supports training MIS. These specific tools are not named in the visible JD.",
+    "jd_quote": ""
+   }
+  ],
+  "gaps": [
+   {
+    "key": "Microfinance Operations",
+    "category": "explicitly_required",
+    "jd_quote": "Deliver functional training on microfinance operations, credit processes, disbursement and collections",
+    "on_resume": false,
+    "near": true,
+    "why": "The employer expects you to train employees in microfinance operations. Your BFSI and health-insurance training experience provides a foundation in financial-services product and process training, but your resume does not demonstrate microfinance operations knowledge.",
+    "proof": "I have delivered product and process training in health insurance and led new-hire training programs. I have also translated operational performance gaps into structured learning interventions. I am now extending this capability into microfinance operations.",
+    "learn": [
+     "Start with the IIBF Certificate Examination in Microfinance syllabus and the basics of SHGs, JLGs, financial inclusion and MFI operating models.",
+     "Study the microfinance loan lifecycle, borrower onboarding, group formation, field operations and repayment processes.",
+     "Complete the IIBF Certificate Examination in Microfinance and prepare a sample microfinance induction training module.",
+     "Create a practical assessment for a hypothetical MFI field officer covering the complete loan lifecycle."
+    ],
+    "link": "https://www.iibf.org.in/certificate-examination-in-microfinance",
+    "books": "Micro-finance Perspective & Operations (2025), Macmillan Education India, listed as IIBF study material.",
+    "youtube": "YouTube: Microfinance in India, SHG and JLG models, financial inclusion and MFI loan lifecycle.",
+    "free_tool": "Google Sheets – create a microfinance loan lifecycle and repayment-tracking simulation.",
+    "platforms": [
+     "IIBF – Certificate Examination in Microfinance",
+     "IIBF – Microfinance Foundation Course",
+     "Coursera – search for Microfinance and Financial Inclusion courses",
+     "Udemy – search for Microfinance Operations and Financial Inclusion"
+    ],
+    "more": [
+     "https://www.iibf.org.in/microfinance-foundation-course",
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12933",
+     "https://mfinindia.org/Resources/industry_standards"
+    ],
+    "chances": "Medium",
+    "bridge": [],
+    "tools": [
+     "Micro-finance Perspective & Operations (2025), Macmillan Education India, listed as IIBF study material.",
+     "YouTube: Microfinance in India, SHG and JLG models, financial inclusion and MFI loan lifecycle.",
+     "Google Sheets – create a microfinance loan lifecycle and repayment-tracking simulation."
+    ]
+   },
+   {
+    "key": "Credit Processes and Credit Assessment",
+    "category": "explicitly_required",
+    "jd_quote": "credit processes",
+    "on_resume": false,
+    "near": true,
+    "why": "The role requires training employees on credit processes. Your experience in product and process training is transferable, but credit appraisal, borrower eligibility and repayment-capacity assessment are not demonstrated.",
+    "proof": "I have designed product and process training interventions and developed assessments based on operational performance gaps. I can apply this instructional approach to credit-process training after acquiring the required technical knowledge.",
+    "learn": [
+     "Understand the fundamentals of lending, borrower assessment and credit appraisal.",
+     "Learn KYC, income assessment, household cash-flow analysis, repayment capacity and credit bureau concepts.",
+     "Study credit risk and loan underwriting using practical case studies.",
+     "Develop a sample credit-assessment training module with borrower scenarios."
+    ],
+    "link": "https://www.coursera.org/specializations/banking-credit-risk-management",
+    "books": "The Essentials of Risk Management – Michel Crouhy, Dan Galai and Robert Mark.",
+    "youtube": "YouTube: Credit appraisal process, borrower assessment, credit underwriting and repayment-capacity analysis.",
+    "free_tool": "Google Sheets – build a borrower income, expenditure and repayment-capacity calculator.",
+    "platforms": [
+     "Coursera – Banking, Credit & Risk Management Specialization",
+     "Udemy – Credit Analysis and Loan Underwriting courses",
+     "NPTEL – search for Banking and Financial Risk Management",
+     "IIBF – banking and credit-related learning resources"
+    ],
+    "more": [
+     "https://www.coursera.org/learn/credit-risk-management-fundamentals",
+     "https://www.iibf.org.in/exam-courses",
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12256"
+    ],
+    "chances": "Medium",
+    "bridge": [],
+    "tools": [
+     "The Essentials of Risk Management – Michel Crouhy, Dan Galai and Robert Mark.",
+     "YouTube: Credit appraisal process, borrower assessment, credit underwriting and repayment-capacity analysis.",
+     "Google Sheets – build a borrower income, expenditure and repayment-capacity calculator."
+    ]
+   },
+   {
+    "key": "Loan Disbursement Processes",
+    "category": "explicitly_required",
+    "jd_quote": "disbursement",
+    "on_resume": false,
+    "near": true,
+    "why": "The role requires functional training on loan disbursement. Your process-training background is transferable, but loan sanction, documentation, disbursement controls and borrower communication are not established.",
+    "proof": "I have delivered new-hire and process training, prepared facilitator guides and assessments, and supported employee readiness through OJT interventions. I can transfer this methodology to loan-disbursement training.",
+    "learn": [
+     "Study the loan lifecycle from approval to disbursement.",
+     "Understand loan documentation, borrower consent, sanction conditions and disbursement controls.",
+     "Study RBI requirements for borrower disclosures and Key Facts Statements.",
+     "Prepare a simulated disbursement checklist and train using practical cases."
+    ],
+    "link": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12256",
+    "books": "Micro-finance Perspective & Operations – IIBF/Macmillan study material.",
+    "youtube": "YouTube: Microfinance loan sanction, documentation and disbursement process.",
+    "free_tool": "Google Sheets – loan-disbursement checklist and process-control tracker.",
+    "platforms": [
+     "IIBF – Certificate Examination in Microfinance",
+     "Coursera – Banking, Credit & Risk Management",
+     "Udemy – Loan Processing and Banking Operations"
+    ],
+    "more": [
+     "https://www.iibf.org.in/certificate-examination-in-microfinance",
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12933"
+    ],
+    "chances": "Medium",
+    "bridge": [],
+    "tools": [
+     "Micro-finance Perspective & Operations – IIBF/Macmillan study material.",
+     "YouTube: Microfinance loan sanction, documentation and disbursement process.",
+     "Google Sheets – loan-disbursement checklist and process-control tracker."
+    ]
+   },
+   {
+    "key": "Loan Collections and Repayment Management",
+    "category": "explicitly_required",
+    "jd_quote": "collections",
+    "on_resume": false,
+    "near": true,
+    "why": "The employer expects functional training on collections. Your sales coaching and performance interventions are transferable, but repayment monitoring, overdue management and ethical recovery practices are not demonstrated.",
+    "proof": "I have conducted more than 50 OJT and field-coaching interventions focused on sales execution, customer engagement and performance improvement. I can adapt my coaching methodology to collections training after learning the relevant processes.",
+    "learn": [
+     "Understand repayment schedules, overdue accounts, delinquency and collection cycles.",
+     "Study collection strategies, early warning indicators and customer communication.",
+     "Learn ethical recovery practices and borrower grievance handling.",
+     "Build a collection-training case study using sample repayment and overdue data."
+    ],
+    "link": "https://mfinindia.org/Resources/industry_standards",
+    "books": "Micro-finance Perspective & Operations – IIBF/Macmillan study material.",
+    "youtube": "YouTube: Microfinance collections management, delinquency management and ethical loan recovery.",
+    "free_tool": "Google Sheets – overdue ageing, repayment tracking and collection-performance dashboard.",
+    "platforms": [
+     "IIBF – Certificate Examination in Microfinance",
+     "Coursera – Banking, Credit & Risk Management",
+     "Udemy – Banking Collections and Debt Recovery courses"
+    ],
+    "more": [
+     "https://www.iibf.org.in/certificate-examination-in-microfinance",
+     "https://mfinindia.org/Resources/industry_standards",
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12256"
+    ],
+    "chances": "Medium",
+    "bridge": [],
+    "tools": [
+     "Micro-finance Perspective & Operations – IIBF/Macmillan study material.",
+     "YouTube: Microfinance collections management, delinquency management and ethical loan recovery.",
+     "Google Sheets – overdue ageing, repayment tracking and collection-performance dashboard."
+    ]
+   },
+   {
+    "key": "RBI Master Directions for NBFC-MFIs",
+    "category": "explicitly_required",
+    "jd_quote": "Provide training on RBI Master Directions for NBFC-MFIs",
+    "on_resume": false,
+    "near": true,
+    "why": "This is a specific regulatory-training responsibility. Your product and process training experience is relevant, but your resume does not demonstrate RBI regulatory training or NBFC-MFI compliance expertise.",
+    "proof": "I have designed product and process training content, facilitator guides and assessments, and have translated identified business gaps into structured learning interventions. I can use this capability to develop RBI regulatory training after completing the technical study.",
+    "learn": [
+     "Read the current RBI Non-Banking Financial Companies – Microfinance Institution Directions, 2025.",
+     "Study the Regulatory Framework for Microfinance Loans Directions and understand their applicability.",
+     "Prepare a clause-wise training matrix covering employee responsibilities and operational controls.",
+     "Create case studies and knowledge checks to assess regulatory understanding.",
+     "Verify regulatory updates before delivering any compliance training."
+    ],
+    "link": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12933",
+    "books": "RBI Master Directions and official regulatory publications should be the primary study material.",
+    "youtube": "YouTube: RBI NBFC-MFI regulations, microfinance lending guidelines and compliance training.",
+    "free_tool": "Google Sheets – regulatory compliance matrix and training completion tracker.",
+    "platforms": [
+     "RBI – official Master Directions",
+     "IIBF – Certificate Examination in Microfinance",
+     "Udemy – search for NBFC and RBI regulatory compliance courses"
+    ],
+    "more": [
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12256",
+     "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=147&fn=2",
+     "https://www.iibf.org.in/certificate-examination-in-microfinance"
+    ],
+    "chances": "Medium",
+    "bridge": [],
+    "tools": [
+     "RBI Master Directions and official regulatory publications should be the primary study material.",
+     "YouTube: RBI NBFC-MFI regulations, microfinance lending guidelines and compliance training.",
+     "Google Sheets – regulatory compliance matrix and training completion tracker."
+    ]
+   },
+   {
+    "key": "MFIN Code of Conduct",
+    "category": "explicitly_required",
+    "jd_quote": "Educate staff on MFIN Code of Conduct",
+    "on_resume": false,
+    "near": true,
+    "why": "The role requires educating employees on industry conduct requirements. Your learner-engagement and process-training background is transferable, but MFIN-specific compliance knowledge is not shown.",
+    "proof": "I have designed structured learning materials, assessments, quizzes and knowledge-sharing initiatives to reinforce employee understanding. I can use these methods to deliver Code of Conduct training.",
+    "learn": [
+     "Read the MFIN Industry Code of Conduct and understand its major provisions.",
+     "Study borrower protection, ethical practices, transparency and grievance redressal.",
+     "Develop realistic field scenarios involving inappropriate employee conduct.",
+     "Prepare a compliance knowledge assessment for microfinance employees."
+    ],
+    "link": "https://mfinindia.org/Resources/industry_standards",
+    "books": "MFIN Industry Code of Conduct, Fourth Edition, and related guidance notes.",
+    "youtube": "YouTube: MFIN Code of Conduct, responsible microfinance lending and borrower protection.",
+    "free_tool": "Google Forms – scenario-based employee compliance assessment.",
+    "platforms": [
+     "MFIN – Industry Code of Conduct",
+     "IIBF – Certificate Examination in Microfinance",
+     "Udemy – search for Ethics and Compliance Training"
+    ],
+    "more": [
+     "https://beta.mfinindia.org/assets/frontend/img/Industry%20Code%20of%20Conduct%20%28CoC%29%20-%204th%20Edition.pdf",
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12256",
+     "https://www.iibf.org.in/certificate-examination-in-microfinance"
+    ],
+    "chances": "Medium",
+    "bridge": [],
+    "tools": [
+     "MFIN Industry Code of Conduct, Fourth Edition, and related guidance notes.",
+     "YouTube: MFIN Code of Conduct, responsible microfinance lending and borrower protection.",
+     "Google Forms – scenario-based employee compliance assessment."
+    ]
+   },
+   {
+    "key": "Fair Practices Code",
+    "category": "explicitly_required",
+    "jd_quote": "Fair Practices Code",
+    "on_resume": false,
+    "near": true,
+    "why": "The JD specifically requires staff awareness of Fair Practices Code requirements. Your existing process-training and assessment skills are transferable, but the regulatory content is missing.",
+    "proof": "I have delivered process training, created learning assessments and supported operational readiness. I can convert Fair Practices Code requirements into structured learning content and practical assessments.",
+    "learn": [
+     "Study the RBI Fair Practices Code requirements applicable to the relevant NBFC and microfinance lending activities.",
+     "Understand borrower communication, loan disclosures, grievance redressal and fair recovery practices.",
+     "Prepare employee-facing examples of compliant and non-compliant conduct.",
+     "Create a Fair Practices Code assessment and branch-level training checklist."
+    ],
+    "link": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12256",
+    "books": "RBI Regulatory Framework for Microfinance Loans Directions and MFIN Industry Code of Conduct.",
+    "youtube": "YouTube: RBI Fair Practices Code for NBFCs and responsible lending practices.",
+    "free_tool": "Google Forms – Fair Practices Code knowledge assessment.",
+    "platforms": [
+     "RBI – official regulatory publications",
+     "MFIN – Industry Code of Conduct",
+     "IIBF – Certificate Examination in Microfinance",
+     "Udemy – search for NBFC Compliance and Fair Lending"
+    ],
+    "more": [
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12256",
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12942",
+     "https://mfinindia.org/Resources/industry_standards"
+    ],
+    "chances": "Medium",
+    "bridge": [],
+    "tools": [
+     "RBI Regulatory Framework for Microfinance Loans Directions and MFIN Industry Code of Conduct.",
+     "YouTube: RBI Fair Practices Code for NBFCs and responsible lending practices.",
+     "Google Forms – Fair Practices Code knowledge assessment."
+    ]
+   },
+   {
+    "key": "Audit Observations and Compliance Gaps",
+    "category": "explicitly_required",
+    "jd_quote": "Drive awareness on audit observations, compliance gaps, and fraud risks",
+    "on_resume": true,
+    "near": true,
+    "why": "Your resume demonstrates performance-gap identification, operational interventions and reporting, but does not explicitly demonstrate audit-observation analysis or regulatory compliance training.",
+    "proof": "I combine TNA/TNI, performance data and field observations to identify product and process capability gaps and drive focused interventions. I also use MIS and dashboards to track performance and prioritize coaching.",
+    "learn": [
+     "Understand operational audit findings, compliance observations and corrective-action tracking.",
+     "Study the difference between a control failure, process deviation and employee knowledge gap.",
+     "Learn root-cause analysis and corrective and preventive action planning.",
+     "Create an audit-observation-to-training-intervention matrix.",
+     "Practise presenting an audit closure and training effectiveness report."
+    ],
+    "link": "https://www.iibf.org.in/exam-courses",
+    "books": "The Essential Internal Auditing – K. H. Spencer Pickett.",
+    "youtube": "YouTube: Internal audit observations, root-cause analysis, CAPA and compliance training.",
+    "free_tool": "Google Sheets – audit finding tracker, root-cause analysis and corrective-action dashboard.",
+    "platforms": [
+     "IIBF – operational risk and banking compliance learning",
+     "Coursera – Risk Management courses",
+     "LinkedIn Learning – Internal Audit and Risk Management",
+     "Udemy – Internal Audit and Compliance Management"
+    ],
+    "more": [
+     "https://www.iibf.org.in/exam-courses",
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12942"
+    ],
+    "chances": "High",
+    "bridge": [],
+    "tools": [
+     "The Essential Internal Auditing – K. H. Spencer Pickett.",
+     "YouTube: Internal audit observations, root-cause analysis, CAPA and compliance training.",
+     "Google Sheets – audit finding tracker, root-cause analysis and corrective-action dashboard."
+    ]
+   },
+   {
+    "key": "Fraud Risk Awareness",
+    "category": "explicitly_required",
+    "jd_quote": "fraud risks",
+    "on_resume": false,
+    "near": true,
+    "why": "The employer expects training that improves employee awareness of fraud risks. Your process-training experience provides a foundation, but fraud-risk identification and prevention are not demonstrated.",
+    "proof": "I have delivered process training and developed performance assessments to improve employee understanding and operational readiness. I can apply the same methodology to fraud-risk awareness training after developing domain knowledge.",
+    "learn": [
+     "Understand common fraud patterns in microfinance and NBFC operations.",
+     "Study identity fraud, documentation fraud, employee misconduct, transaction irregularities and borrower-related risks.",
+     "Read the applicable RBI fraud-risk management directions.",
+     "Develop fraud-risk case studies and employee awareness assessments.",
+     "Build a fraud-awareness training module with escalation scenarios."
+    ],
+    "link": "https://systemhealth.rbi.org.in/Scripts/BS_ViewMasDirections.aspx_id%3D12704.html",
+    "books": "Corporate Fraud Handbook – Joseph T. Wells.",
+    "youtube": "YouTube: Banking fraud prevention, NBFC fraud risk management and operational fraud indicators.",
+    "free_tool": "Google Sheets – fraud incident register and risk-indicator tracker.",
+    "platforms": [
+     "IIBF – Prevention of Cyber Crimes and Fraud Management",
+     "Coursera – Fraud Detection and Risk Management courses",
+     "Udemy – Banking Fraud Prevention and Investigation",
+     "LinkedIn Learning – Fraud Prevention and Risk Management"
+    ],
+    "more": [
+     "https://www.iibf.org.in/exam-courses",
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12942"
+    ],
+    "chances": "Medium",
+    "bridge": [],
+    "tools": [
+     "Corporate Fraud Handbook – Joseph T. Wells.",
+     "YouTube: Banking fraud prevention, NBFC fraud risk management and operational fraud indicators.",
+     "Google Sheets – fraud incident register and risk-indicator tracker."
+    ]
+   },
+   {
+    "key": "Branch Visits and Branch-Based Training Needs Diagnosis",
+    "category": "explicitly_required",
+    "jd_quote": "Conduct regular branch visits to evaluate staff performance",
+    "on_resume": true,
+    "near": true,
+    "why": "You have field-coaching, OJT and performance-observation experience. However, regular branch ownership and formal branch performance evaluation are not explicitly demonstrated.",
+    "proof": "I have conducted more than 50 OJT and field-coaching interventions, using field observations and performance data to identify capability gaps and prioritize coaching.",
+    "learn": [
+     "Learn structured branch-performance observation and field-training diagnosis.",
+     "Develop a branch-visit checklist covering employee knowledge, process adherence, productivity and training needs.",
+     "Practise converting branch observations into a monthly training intervention plan.",
+     "Build a branch-wise performance and training effectiveness dashboard."
+    ],
+    "link": "https://www.iibf.org.in/certificate-examination-in-microfinance",
+    "books": "The Coaching Habit – Michael Bungay Stanier.",
+    "youtube": "YouTube: Field sales coaching, branch performance monitoring and training needs analysis.",
+    "free_tool": "Google Forms and Google Sheets – branch visit assessment and observation tracker.",
+    "platforms": [
+     "LinkedIn Learning – Coaching and Developing Employees",
+     "Coursera – People Management and Coaching",
+     "Udemy – Field Sales Coaching and Performance Management"
+    ],
+    "more": [
+     "https://www.iibf.org.in/certificate-examination-in-microfinance",
+     "https://www.coursera.org/"
+    ],
+    "chances": "High",
+    "bridge": [],
+    "tools": [
+     "The Coaching Habit – Michael Bungay Stanier.",
+     "YouTube: Field sales coaching, branch performance monitoring and training needs analysis.",
+     "Google Forms and Google Sheets – branch visit assessment and observation tracker."
+    ]
+   },
+   {
+    "key": "Center Meeting Observation",
+    "category": "explicitly_required",
+    "jd_quote": "Observe center meetings and provide on-the-job coaching",
+    "on_resume": true,
+    "near": true,
+    "why": "Your field-coaching experience is relevant, but observing microfinance center meetings and coaching field staff in group-lending procedures are not explicitly demonstrated.",
+    "proof": "I have conducted 50+ OJT and field-coaching interventions focused on product pitching, customer engagement, objection handling and sales execution.",
+    "learn": [
+     "Understand the purpose and structure of microfinance center meetings.",
+     "Study group lending, repayment collection, borrower communication and meeting discipline.",
+     "Develop an observation checklist for center meetings.",
+     "Practise delivering feedback and coaching based on observed employee behaviour."
+    ],
+    "link": "https://www.iibf.org.in/certificate-examination-in-microfinance",
+    "books": "Micro-finance Perspective & Operations – IIBF/Macmillan study material.",
+    "youtube": "YouTube: Joint liability group meetings, microfinance center meetings and field officer responsibilities.",
+    "free_tool": "Google Forms – center meeting observation and field coaching checklist.",
+    "platforms": [
+     "IIBF – Certificate Examination in Microfinance",
+     "Udemy – Microfinance Field Operations",
+     "Coursera – Coaching and People Management"
+    ],
+    "more": [
+     "https://www.iibf.org.in/certificate-examination-in-microfinance",
+     "https://mfinindia.org/Resources/industry_standards"
+    ],
+    "chances": "High",
+    "bridge": [],
+    "tools": [
+     "Micro-finance Perspective & Operations – IIBF/Macmillan study material.",
+     "YouTube: Joint liability group meetings, microfinance center meetings and field officer responsibilities.",
+     "Google Forms – center meeting observation and field coaching checklist."
+    ]
+   },
+   {
+    "key": "Policy and Process Rollout",
+    "category": "explicitly_required",
+    "jd_quote": "Support implementation of new products and policy updates",
+    "on_resume": true,
+    "near": true,
+    "why": "Your resume shows product/process training and stakeholder coordination. However, ownership of banking or NBFC regulatory policy rollout is not explicitly demonstrated.",
+    "proof": "I design product and process training content, facilitator guides and assessments, and coordinate with Operations, HRBP and business leaders to align learning interventions with business requirements.",
+    "learn": [
+     "Study structured policy communication and change-management approaches.",
+     "Learn how to translate policy updates into role-based training material.",
+     "Develop a policy rollout communication matrix for different branches.",
+     "Create a knowledge assessment to verify employee understanding after rollout."
+    ],
+    "link": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12933",
+    "books": "Leading Change – John P. Kotter.",
+    "youtube": "YouTube: Policy rollout, organizational change management and employee communication.",
+    "free_tool": "Google Workspace – Google Forms, Sheets and Slides for policy communication and assessments.",
+    "platforms": [
+     "Coursera – Change Management courses",
+     "LinkedIn Learning – Change Management Foundations",
+     "Udemy – Organizational Change Management"
+    ],
+    "more": [
+     "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12933",
+     "https://www.iibf.org.in/exam-courses"
+    ],
+    "chances": "High",
+    "bridge": [],
+    "tools": [
+     "Leading Change – John P. Kotter.",
+     "YouTube: Policy rollout, organizational change management and employee communication.",
+     "Google Workspace – Google Forms, Sheets and Slides for policy communication and assessments."
+    ]
+   }
+  ],
+  "implied": [],
+  "exp_diff": "The resume states 15+ years of overall experience, 4+ years of corporate training experience and 2+ years leading sales training in health insurance. The JD screenshot displays '37 years in Microfinance / NBFC / Banking'. This figure is ambiguous and must be confirmed from the original job listing; it has not been reinterpreted as 3–7 years. Your current domain is health insurance, BFSI, BPO and corporate training, while the JD focuses on microfinance, NBFC and banking operations. Functionally, the candidate has substantial training leadership experience. The main difference is domain and technical-function exposure, rather than a fundamental L&D leadership gap. The resume does not establish direct microfinance or NBFC operational experience.",
+  "dept_diff": "JD department/function: Regional Training, Learning & Development, Microfinance Operations and Banking Compliance. Candidate's current department/function: Training & L&D / Sales Enablement at PolicyBazaar, focused on health-insurance product training, new-hire training, performance coaching, field coaching and sales capability development. Both roles belong to the Training & Development function, but the target role has a stronger operational, microfinance, regulatory and compliance-training orientation.",
+  "required_skills": [
+   "Induction training for new joiners",
+   "Functional training on microfinance operations",
+   "Credit-process training",
+   "Disbursement-process training",
+   "Collections training",
+   "Refresher training based on performance gaps",
+   "RBI Master Directions for NBFC-MFIs",
+   "MFIN Code of Conduct",
+   "Fair Practices Code",
+   "Audit observations awareness",
+   "Compliance-gap awareness",
+   "Fraud-risk awareness",
+   "Training Needs Identification through field visits",
+   "Training planning aligned with business requirements",
+   "Branch visits and staff performance evaluation",
+   "Center meeting observation",
+   "On-the-job coaching",
+   "Monthly and quarterly training calendar preparation",
+   "Training records and assessment-score maintenance",
+   "Training effectiveness tracking and reporting",
+   "New product and policy-update rollout",
+   "Communication across branches",
+   "Training coverage",
+   "Employee productivity improvement",
+   "Reduction in audit and compliance observations",
+   "Training effectiveness scores"
+  ],
+  "qualification": {
+   "jd_wants": "Graduate (Mandatory); Postgraduate / MBA (Preferred).",
+   "resume_has": "Master's Degree in English, DRG Goenka Distance Education College, 2016; B.Sc. MPC, DRG Government Degree College, 2013; Intermediate MPC, 2008; SSC, 2006. No professional banking, microfinance or regulatory certification is listed.",
+   "gap": "The mandatory graduate qualification is met through the B.Sc. The postgraduate preference is also met through the Master's Degree in English. An MBA is not shown, but it is an alternative preferred qualification rather than an established mandatory gap. Domain-specific microfinance certification is not listed.",
+   "learn": [
+    "No additional academic degree is required based on the visible JD.",
+    "Consider the IIBF Certificate Examination in Microfinance to strengthen domain credibility.",
+    "Study the IIBF Microfinance Foundation Course as an introductory option.",
+    "Consider IIBF fraud-management and operational-risk certifications to strengthen regulatory and compliance knowledge."
+   ]
+  },
+  "asked_count": 27,
+  "generated": "30 Nov 2026, 07:22 PM",
+  "verdict": "You have a strong transferable foundation for this training leadership role. Your resume demonstrates NHT, refresher training, TNA/TNI, field coaching, OJT, calendar management, training MIS, reporting, performance analysis and team leadership. The major gaps are microfinance operations, credit assessment, loan disbursement, collections, RBI NBFC-MFI regulations, MFIN Code of Conduct, Fair Practices Code and fraud-risk awareness. Your graduate and postgraduate qualifications meet the visible education requirements. This is primarily a domain and technical-knowledge transition, not a fundamental Training & L&D capability gap. The experience requirement shown as '37 years' is ambiguous and must be verified before judging eligibility.",
+  "interview": [
+   {
+    "q": "You have primarily worked in health insurance training. How will you train employees in microfinance operations?",
+    "a": "My core strength is designing and delivering structured financial-services training. At PolicyBazaar, I lead eight training professionals and support capability development for more than 100 Relationship Managers. I conduct TNA/TNI, design product and process training, and use OJT and field coaching to improve performance. Although microfinance is a new technical domain for me, I have a proven training methodology and am building my understanding of microfinance operations through IIBF study material and RBI guidelines.",
+    "tip": ""
+   },
+   {
+    "q": "What do you know about RBI Master Directions for NBFC-MFIs?",
+    "a": "My previous experience has focused on health-insurance product and process training rather than direct NBFC-MFI regulatory training. I understand that this role requires accurate communication of regulatory requirements to frontline employees. I am studying the applicable RBI Master Directions, including microfinance lending requirements, and would convert the relevant provisions into role-based training modules, practical scenarios and assessments.",
+    "tip": ""
+   },
+   {
+    "q": "How would you identify training needs across multiple branches?",
+    "a": "I would combine branch visits, staff observations, performance reports, audit findings and assessment scores. This is similar to my existing approach at PolicyBazaar, where I combine TNA/TNI, performance data and field observations to identify product, process and sales capability gaps. I would then prioritize interventions and measure their impact through employee assessments and operational performance.",
+    "tip": ""
+   },
+   {
+    "q": "How would you improve employee productivity through training?",
+    "a": "I would first identify the performance gap and determine whether it is caused by a knowledge, process or behavioural issue. At PolicyBazaar, I have used targeted learning interventions, 50+ OJT and field-coaching activities, knowledge checks and performance dashboards. I would apply the same methodology to microfinance employee productivity, while aligning interventions with operational KPIs.",
+    "tip": ""
+   },
+   {
+    "q": "How will you ensure that employees understand the MFIN Code of Conduct and Fair Practices Code?",
+    "a": "I would translate the requirements into practical employee scenarios, explain acceptable and unacceptable conduct, conduct knowledge assessments and reinforce learning through field observations. My experience in creating facilitator guides, digital learning resources, quizzes and assessments would support this process. I would ensure all regulatory content is validated against the latest official requirements.",
+    "tip": ""
+   },
+   {
+    "q": "How would you reduce audit and compliance observations through training?",
+    "a": "I would classify audit findings by root cause, identify which findings relate to employee knowledge or process understanding, and create targeted training interventions. I already use performance data and field observations to identify capability gaps and prioritize coaching. I would extend this approach by tracking repeat observations, assessment results and corrective-action completion.",
+    "tip": ""
+   },
+   {
+    "q": "How would you manage a regional training calendar and monitor its effectiveness?",
+    "a": "I have experience in training planning, calendar management, MIS, dashboards and performance reporting. I would create a monthly and quarterly calendar based on branch needs, regulatory priorities and operational performance. I would monitor coverage, attendance, assessment scores, field application and business outcomes.",
+    "tip": ""
+   },
+   {
+    "q": "What is your biggest learning gap for this role?",
+    "a": "My biggest gap is specialized microfinance and NBFC operational knowledge, particularly credit processes, disbursement, collections and RBI/MFIN compliance requirements. My training leadership, TNA, OJT, field coaching and performance-management capabilities are already established. I am addressing the domain gap through structured IIBF learning, RBI publications and practical microfinance case studies.",
+    "tip": ""
+   }
+  ],
+  "ai": true,
+  "ai_mode": true,
+  "ai_engine": "paste-back (ChatGPT / any AI via copy-paste, no API key)",
+  "sources": [
+   "paste-back from ChatGPT/any AI"
+  ]
+ }
+}
