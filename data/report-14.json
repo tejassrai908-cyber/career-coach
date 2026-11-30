@@ -1,0 +1,49 @@
+{
+ "id": 14,
+ "title": "Pasted ChatGPT analysis",
+ "role": "Regional Training / L&D – Microfinance, NBFC & Banking",
+ "created": "30 Nov 2026, 06:51 PM",
+ "jd_text": "",
+ "report": {
+  "role": "Regional Training / L&D – Microfinance, NBFC & Banking",
+  "role_label": "Regional Training / L&D – Microfinance, NBFC & Banking",
+  "match_pct": 68,
+  "have": [],
+  "gaps": [],
+  "implied": [],
+  "exp_diff": "15+ years overall experience, including 4+ years of corporate training and 2+ years of sales training leadership. The JD displays 37 years, which needs recruiter clarification because it may mean 3–7 years.",
+  "dept_diff": "JD: Regional Training and L&D in Microfinance/NBFC/Banking. Candidate: Training and L&D / Sales Enablement in Health Insurance.",
+  "required_skills": [
+   "Microfinance operations",
+   "Credit processes",
+   "Disbursement and collections",
+   "RBI Master Directions for NBFC-MFIs",
+   "MFIN Code of Conduct",
+   "Fair Practices Code",
+   "Training Needs Identification",
+   "Field coaching",
+   "Audit and compliance awareness",
+   "Training MIS and reporting",
+   "Training calendar management",
+   "Training effectiveness evaluation"
+  ],
+  "qualification": {
+   "jd_wants": "Graduate (Mandatory); Postgraduate / MBA (Preferred)",
+   "resume_has": "Master's Degree in English (2016) and B.Sc. MPC (2013).",
+   "gap": "No mandatory education gap. Postgraduate qualification is satisfied.",
+   "learn": [
+    "No additional degree required for this JD."
+   ]
+  },
+  "asked_count": 0,
+  "generated": "30 Nov 2026, 06:51 PM",
+  "verdict": "Strong functional alignment with Training and L&D leadership, but domain-specific gaps exist in microfinance operations, credit processes and NBFC regulatory compliance. The candidate meets the educational requirements. Focus preparation on microfinance domain knowledge and regulatory training.",
+  "interview": [],
+  "ai": true,
+  "ai_mode": true,
+  "ai_engine": "paste-back (ChatGPT / any AI via copy-paste, no API key)",
+  "sources": [
+   "paste-back from ChatGPT/any AI"
+  ]
+ }
+}
