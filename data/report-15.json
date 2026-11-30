@@ -1,0 +1,62 @@
+{
+ "id": 15,
+ "title": "Pasted ChatGPT analysis",
+ "role": "\"Coursera – Risk Management\",",
+ "created": "30 Nov 2026, 06:59 PM",
+ "jd_text": "",
+ "report": {
+  "role": "\"Coursera – Risk Management\",",
+  "role_label": "\"Coursera – Risk Management\",",
+  "match_pct": 0,
+  "have": [],
+  "gaps": [
+   {
+    "key": "\"LinkedIn Learning – Excel Dashboards\",",
+    "category": "explicitly_required",
+    "on_resume": false,
+    "near": false,
+    "why": "",
+    "proof": "",
+    "learn": [
+     "\"LinkedIn Learning – Internal Audit and Compliance\"",
+     "],",
+     "\"more\": [",
+     "\"https://www.theiia.org/en/learning/\",",
+     "\"https://www.theiia.org/en/learning/online/\","
+    ],
+    "link": "https://www.theiia.org/en/learning/",
+    "books": "",
+    "youtube": "",
+    "free_tool": "",
+    "more": [
+     "https://www.theiia.org/en/learning/",
+     "https://www.theiia.org/en/learning/online/",
+     "https://www.rbi.org.in/",
+     "https://www.nptel.ac.in/"
+    ],
+    "chances": "",
+    "jd_quote": "",
+    "platforms": [],
+    "bridge": [],
+    "tools": []
+   }
+  ],
+  "implied": [],
+  "exp_diff": "",
+  "dept_diff": "",
+  "required_skills": [
+   "\"LinkedIn Learning – Excel Dashboards\","
+  ],
+  "qualification": {},
+  "asked_count": 1,
+  "generated": "30 Nov 2026, 06:59 PM",
+  "verdict": "",
+  "interview": [],
+  "ai": true,
+  "ai_mode": true,
+  "ai_engine": "paste-back (ChatGPT / any AI via copy-paste, no API key)",
+  "sources": [
+   "paste-back from ChatGPT/any AI"
+  ]
+ }
+}
